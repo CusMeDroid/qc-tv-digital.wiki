@@ -8,7 +8,7 @@ PAP adalah singkatan dari (Pesan, Antar, Pasang).
 # Rekomendasi Set Top Box (STB)
 Kami merekomendasikan STB sekaligus menawarkan jasa PAP. Di dalam sebuah produk yang direkomendasikan kualitas harus memumpuni sebelum diberikan ke pelanggan.
 
-## Bantuan
+# Bantuan
 1. Set Top Box (STB) adalah alat penerima siaran digital, inti dari fungsi sistem tersebut yaitu memperjernih gambar pada layar TV anda dan dapat terhubung ke Hotspot/WIFI untuk menjelajah internet seperti youtube, vidio, tiktok dan lain sebagainya. Fungsi lainnya seperti FM Radio, Media Pembaca Flashdisk atau SD Card untuk membuka file foto/video. Setiap STB memiliki fitur yang mendukung dan tidak, tergantung merk dan juga versi STB-nya.
 2. Seperti yang sudah kami jelaskan di atas, bahwa kami ingin memberikan yang terbaik untuk pelanggan. Jadi kami siap bekerja ekstra untuk memilih barang yang kami tawarkan.
 3. Harga yang di atas merupakan perhitungan dari jasa dan barang, untuk pemasangan sudah terhitung dan pelanggan akan diajari cara pemakaian STB tersebut, tetapi untuk pengiriman mungkin dapat di pertimbangkan lagi bila jarak yang di tempuh di luar dari jangkauan kami, tepatnya lokasi pada jakarta timur (Matraman) untuk gratis ongkir (ongkos kirim), untuk yang diluar pulau dari kami dengan berat hati kami tidak dapat memproses lebih lanjut. Tolong dicatat garansi kami hanya sebatas perbaikan gambar karena kabel tersenggol & salah pencet. Selebihnya silahkan klaim garansi ke masing-masing vendor merk STB.
